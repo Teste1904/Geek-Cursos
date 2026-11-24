@@ -1,0 +1,21 @@
+TextWindow.WriteLine("Coloque suas notas abaixo e suas faltas:")
+
+TextWindow.WriteLine("Coloque sua PRIMEIRA NOTA!")
+NOTA_UM = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque sua SEGUNDA NOTA!")
+NOTA_DOIS = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque suas FALTAS!")
+FALTAS = TextWindow.Read()
+
+SOMA_NOTAS = NOTA_UM + NOTA_DOIS
+MEDIA = SOMA_NOTAS / 2
+
+If MEDIA >= 7 And FALTAS <= 25 Then
+  TextWindow.WriteLine("Você Passou! A sua média foi " + MEDIA)
+  TextWindow.WriteLine("O número de faltas foi " + FALTAS)
+Else
+  TextWindow.WriteLine("Você foi Reprovado! A sua média foi" + MEDIA)
+  TextWindow.WriteLine("O número de faltas foi " + FALTAS)
+EndIf

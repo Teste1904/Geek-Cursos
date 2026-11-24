@@ -1,0 +1,9 @@
+TextWindow.WriteLine("Coloque a quantidade de produtos no estoque:")
+
+ESTOQUE = TextWindow.Read()
+
+If ESTOQUE <= 10 then
+  TextWindow.WriteLine("O estoque está baixo!, por favor reabastecer!")
+Else
+  TextWindow.WriteLine("O estoque está cheio!")
+ EndIf

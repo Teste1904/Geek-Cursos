@@ -1,0 +1,11 @@
+TextWindow.WriteLine("Programa de Muntiplicar dois números!")
+TextWindow.WriteLine("Insira o PRIMEIRO:")
+
+PRIMEIRO = TextWindow.Read()
+
+TextWindow.WriteLine("Insira o SEGUNDO:")
+SEGUNDO = TextWindow.Read()
+
+RESULTADO = PRIMEIRO*SEGUNDO
+TextWindow.WriteLine("O Resultado é:")
+TextWindow.WriteLine(RESULTADO)

@@ -1,0 +1,25 @@
+TextWindow.WriteLine("Escolha o Valor que a Tartaruga ira andar no Eixo X")
+X = TextWindow.Read()
+
+TextWindow.WriteLine("Escolha quantas Vezes a Tartaruga ira desenhar")
+D = TextWindow.Read()
+
+Turtle.Show()
+
+For Andar=1 To D
+  Turtle.TurnLeft()
+  Turtle.Move(X)
+  Turtle.TurnRight()
+  Turtle.Move(X)
+  Turtle.TurnRight()
+  Turtle.Move(X)
+    Turtle.TurnLeft()
+  Turtle.Move(X)
+  Turtle.TurnRight()
+  Turtle.Move(X)
+  Turtle.TurnRight()
+  Turtle.Move(X)
+    Turtle.TurnLeft()
+    Turtle.Move(X)
+    
+EndFor

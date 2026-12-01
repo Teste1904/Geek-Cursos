@@ -1,0 +1,26 @@
+Sub Mostrar_Hora
+  TextWindow.WriteLine(Clock.Time)
+  TextWindow.WriteLine("Horário de Brasília")
+EndSub
+
+TextWindow.WriteLine("Bem-Vindo ao Programa!")
+
+Mostrar_Hora()
+
+Senha = "123098"
+Tentativas = 0
+
+While Digitado <> Senha And Tentativas < 3
+  TextWindow.WriteLine("Digite a Senha:")
+  Tentativas = Tentativas + 1
+  Digitado = TextWindow.Read()
+  EndWhile
+
+If Tentativas >= 3 Then
+  TextWindow.WriteLine("Excesso de tentativas!")
+  Mostrar_Hora()
+  
+Else
+  TextWindow.WriteLine("Você acertou a Senha!")
+  Mostrar_Hora()
+  EndIf

@@ -1,0 +1,17 @@
+TextWindow.WriteLine("Coloque qual Espessura a Linha terá")
+Espessura = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque a Coordenada de X:")
+X = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque a Coordenada de Y:")
+Y = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque a Largura")
+Largura = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque a Altura")
+Altura= TextWindow.Read()
+
+GraphicsWindow.PenWidth=Espessura
+GraphicsWindow.DrawEllipse(X, Y, Largura, Altura)

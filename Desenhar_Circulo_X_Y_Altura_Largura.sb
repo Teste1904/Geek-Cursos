@@ -1,0 +1,14 @@
+TextWindow.WriteLine("Coloque a Coordenada de X:")
+X = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque a Coordenada de Y:")
+Y = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque a Largura")
+Largura = TextWindow.Read()
+
+TextWindow.WriteLine("Coloque a Altura")
+Altura= TextWindow.Read()
+
+GraphicsWindow.BrushColor = "Red"
+GraphicsWindow.FillEllipse(X, Y, Largura, Altura)
